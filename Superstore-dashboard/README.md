@@ -1,6 +1,6 @@
 # Superstore Malaysia: Sales, Forecasting and Profitability Dashboard (Power BI)
 
-A Power BI project for the Sales & Marketing department of Superstore, covering sales in Malaysia from 2014 to 2017. It was built for the course Big Data Analytics
+A Power BI project for the Sales & Marketing department of Superstore, covering sales in Malaysia from 2014 to 2017.
 
 ## Objectives
 
